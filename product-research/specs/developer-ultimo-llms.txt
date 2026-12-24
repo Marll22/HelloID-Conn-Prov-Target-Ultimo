@@ -1,0 +1,120 @@
+# Ultimo Developer
+
+> Agents can also search and read this documentation through its [MCP server](https://developer.ultimo.net/~gitbook/mcp).
+
+This documentation is published with GitBook. GitBook is the documentation platform designed so that both humans and AI agents can read, navigate, and reason over technical content effectively. Learn more at gitbook.com.
+
+This site has an agentic ask interface you may use to query the documentation dynamically by asking a question.
+
+Perform an HTTP GET request on the following URL with the `ask` and `goal` query parameters:
+
+```
+GET https://developer.ultimo.net/index.md?ask=<question>&goal=<user_goal>
+```
+
+`ask` is the immediate question: it should be specific, self-contained, and written in natural language.
+`goal` is what the user is ultimately trying to achieve, the reason they need the answer. Sharing it helps GitBook give you a better, more relevant answer. A goal is most helpful when it describes the outcome the user wants rather than restating the question. For example, with `ask=how do I create an API token`, a goal like `automate deployments from our CI pipeline` lets GitBook tailor the answer to that use case.
+
+The response will contain a direct answer to the question and relevant excerpts and sources from the documentation.
+
+## Pages
+
+- [Welcome](https://developer.ultimo.net/readme.md)
+- [Getting started](https://developer.ultimo.net/getting-started/llms.txt)
+  - [Introduction](https://developer.ultimo.net/getting-started/introduction.md)
+  - [Software editions](https://developer.ultimo.net/getting-started/software-editions.md)
+- [API guide](https://developer.ultimo.net/api-guide/llms.txt)
+  - [REST](https://developer.ultimo.net/api-guide/rest.md)
+    - [Requesting data](https://developer.ultimo.net/api-guide/rest/resource-paths.md)
+    - [Inserting data](https://developer.ultimo.net/api-guide/rest/inserting-data.md)
+    - [Inserting data in batch](https://developer.ultimo.net/api-guide/rest/inserting-data-in-batch.md)
+    - [File uploads](https://developer.ultimo.net/api-guide/rest/file-uploads.md)
+    - [Query options](https://developer.ultimo.net/api-guide/rest/query-options.md)
+    - [Special characters](https://developer.ultimo.net/api-guide/rest/special-characters.md)
+    - [Testing REST](https://developer.ultimo.net/api-guide/rest/testing-rest.md)
+    - [Additional security](https://developer.ultimo.net/api-guide/rest/additional-security.md)
+    - [Limits and quotas](https://developer.ultimo.net/api-guide/rest/limits-and-quotas.md)
+  - [HTTP POST](https://developer.ultimo.net/api-guide/http-post.md)
+    - [Overview of a POST request](https://developer.ultimo.net/api-guide/http-post/http-post-overview-of-a-post-request.md)
+    - [Requesting data](https://developer.ultimo.net/api-guide/http-post/requesting-data.md)
+    - [Inserting data](https://developer.ultimo.net/api-guide/http-post/inserting-data.md)
+    - [Testing HTTP POST](https://developer.ultimo.net/api-guide/http-post/testing-http-post.md)
+    - [Additional security](https://developer.ultimo.net/api-guide/http-post/additional-security.md)
+  - [SOAP](https://developer.ultimo.net/api-guide/soap.md)
+    - [Overview of a SOAP request](https://developer.ultimo.net/api-guide/soap/overview-of-a-post-request.md)
+    - [Requesting data](https://developer.ultimo.net/api-guide/soap/requesting-data.md)
+    - [Inserting data](https://developer.ultimo.net/api-guide/soap/inserting-data.md)
+    - [Testing SOAP](https://developer.ultimo.net/api-guide/soap/testing-soap.md)
+    - [Additional security](https://developer.ultimo.net/api-guide/soap/additional-security.md)
+  - [Third-party integration](https://developer.ultimo.net/api-guide/third-party-integration.md)
+  - [Error handling](https://developer.ultimo.net/api-guide/error-handling.md)
+- [CONNECTORS](https://developer.ultimo.net/connectors/llms.txt)
+  - [BI Platform](https://developer.ultimo.net/connectors/bi-platform.md): Creating a database user and connecting to the Ultimo cloud database.
+    - [Create database user](https://developer.ultimo.net/connectors/bi-platform/create-database-user.md): Application managers can use the Ultimo Customer Portal to create, adjust and add their own database user for their BI Platform whenever it is included in the licence.
+    - [Connect to the database](https://developer.ultimo.net/connectors/bi-platform/connection.md): Connecting to your Ultimo cloud database
+    - [How to connect Power BI to the Ultimo database](https://developer.ultimo.net/connectors/bi-platform/how-to-connect-power-bi-to-the-ultimo-database.md)
+    - [Expiring passwords](https://developer.ultimo.net/connectors/bi-platform/expiring-passwords.md): Instructions on how to reset expiring database passwords
+  - [Exchange Online](https://developer.ultimo.net/connectors/exchange-online.md)
+    - [Email import](https://developer.ultimo.net/connectors/exchange-online/email-import.md)
+    - [Custom SMTP](https://developer.ultimo.net/connectors/exchange-online/custom-smtp.md)
+  - [LDAP](https://developer.ultimo.net/connectors/ldap.md)
+    - [LDAP connector](https://developer.ultimo.net/connectors/ldap/ldap-connector.md)
+    - [Cloud vs on-premises](https://developer.ultimo.net/connectors/ldap/cloud-vs-on-premises.md)
+  - [SCIM](https://developer.ultimo.net/connectors/scim.md)
+  - [OCI](https://developer.ultimo.net/connectors/oci.md)
+  - [Universal Print](https://developer.ultimo.net/connectors/universal-print.md): Print from Ultimo to printers managed in Microsoft Universal Print.
+    - [Prerequisites & limitations](https://developer.ultimo.net/connectors/universal-print/prerequisites-and-limitations.md)
+    - [How to set up](https://developer.ultimo.net/connectors/universal-print/how-to-setup.md)
+- [API key Templates](https://developer.ultimo.net/api-key-templates/llms.txt)
+  - [Introduction](https://developer.ultimo.net/api-key-templates/introduction.md)
+  - [Master data](https://developer.ultimo.net/api-key-templates/master-data.md)
+    - [Cost centers](https://developer.ultimo.net/api-key-templates/master-data/cost-centers.md)
+    - [Departments](https://developer.ultimo.net/api-key-templates/master-data/departments.md)
+    - [Employees](https://developer.ultimo.net/api-key-templates/master-data/employees.md)
+    - [Service contracts](https://developer.ultimo.net/api-key-templates/master-data/service-contracts.md)
+    - [Suppliers](https://developer.ultimo.net/api-key-templates/master-data/suppliers.md)
+  - [Assets](https://developer.ultimo.net/api-key-templates/assets.md)
+    - [Technical assets](https://developer.ultimo.net/api-key-templates/assets/technical-service.md)
+    - [Medical assets](https://developer.ultimo.net/api-key-templates/assets/medical-assets.md)
+    - [Fleet objects](https://developer.ultimo.net/api-key-templates/assets/fleet-objects.md)
+    - [Infra objects](https://developer.ultimo.net/api-key-templates/assets/infra-objects.md)
+    - [IT configuration items](https://developer.ultimo.net/api-key-templates/assets/it-configuration-items.md)
+  - [Jobs](https://developer.ultimo.net/api-key-templates/jobs.md)
+    - [Technical Service jobs](https://developer.ultimo.net/api-key-templates/jobs/technical-service-jobs.md)
+    - [Medical jobs](https://developer.ultimo.net/api-key-templates/jobs/medical-jobs.md)
+    - [Fleet jobs](https://developer.ultimo.net/api-key-templates/jobs/fleet-jobs.md)
+    - [Infra jobs](https://developer.ultimo.net/api-key-templates/jobs/infra-jobs.md)
+    - [IT-incidents](https://developer.ultimo.net/api-key-templates/jobs/it-incidents.md)
+    - [Attach or change images](https://developer.ultimo.net/api-key-templates/jobs/attach-or-change-images.md): Workflow: REST\_AttachImageToJob
+  - [Article](https://developer.ultimo.net/api-key-templates/article.md)
+    - [Create articles](https://developer.ultimo.net/api-key-templates/article/create-articles.md): Workflow: REST\_Article\_Import
+    - [Create article supplier](https://developer.ultimo.net/api-key-templates/article/create-article-supplier.md): Workflow: REST\_ArticleVendor\_Import
+  - [IoT](https://developer.ultimo.net/api-key-templates/iot.md)
+    - [REST](https://developer.ultimo.net/api-key-templates/iot/rest.md)
+    - [HTTP POST](https://developer.ultimo.net/api-key-templates/iot/http-post-xml.md)
+    - [SOAP](https://developer.ultimo.net/api-key-templates/iot/soap-xml.md)
+  - [Reservations](https://developer.ultimo.net/api-key-templates/reservations.md)
+    - [Create reservation](https://developer.ultimo.net/api-key-templates/reservations/create-reservation.md)
+    - [Update reservation](https://developer.ultimo.net/api-key-templates/reservations/update-reservation.md)
+    - [Cancel reservation](https://developer.ultimo.net/api-key-templates/reservations/cancel-reservation.md)
+    - [Get reservations](https://developer.ultimo.net/api-key-templates/reservations/get-reservations.md)
+  - [Track & Trace](https://developer.ultimo.net/api-key-templates/track-and-trace.md)
+- [Database](https://developer.ultimo.net/database/llms.txt)
+  - [BI overview](https://developer.ultimo.net/database/bi-overview.md)
+    - [BI functions](https://developer.ultimo.net/database/bi-overview/bi-functions.md)
+    - [BI views](https://developer.ultimo.net/database/bi-overview/bi-views.md)
+- [Azure documentation](https://developer.ultimo.net/azure-documentation/llms.txt)
+  - [Terms & Conditions](https://developer.ultimo.net/azure-documentation/terms-and-conditions.md)
+  - [Azure migration](https://developer.ultimo.net/azure-documentation/migration-to-azure.md): Impact on interfaces when migrating to Azure
+    - [Export alternatives](https://developer.ultimo.net/azure-documentation/migration-to-azure/export-alternatives.md)
+    - [Import alternatives](https://developer.ultimo.net/azure-documentation/migration-to-azure/import-alternatives.md)
+    - [LDAP](https://developer.ultimo.net/azure-documentation/migration-to-azure/ldap.md)
+  - [Set up standard Microsoft Entra ID authentication](https://developer.ultimo.net/azure-documentation/setup-standard-single-sign-on-with-ms-entra-id.md): This page provides instructions for enabling the default SSO implementation and outlines important considerations for user management. This content applies only to the default SSO implementation.
+  - [Custom Microsoft Entra ID authentication](https://developer.ultimo.net/azure-documentation/azure-authentication.md)
+  - [Azure IP addresses](https://developer.ultimo.net/azure-documentation/azure-ip-addresses.md)
+  - [Microsoft Entra ID SCIM provisioning](https://developer.ultimo.net/azure-documentation/microsoft-entra-id-scim-provisioning.md)
+- [Reporting](https://developer.ultimo.net/reporting/llms.txt)
+  - [Crystal Reports](https://developer.ultimo.net/reporting/crystal-reports.md)
+    - [Reporting strategy](https://developer.ultimo.net/reporting/crystal-reports/reporting-strategy.md)
+    - [Alternatives](https://developer.ultimo.net/reporting/crystal-reports/alternatives.md)
+    - [List of removed reports](https://developer.ultimo.net/reporting/crystal-reports/list-of-removed-reports.md)
