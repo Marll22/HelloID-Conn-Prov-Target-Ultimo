@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>UltimoSDK</id>
+    <version>1.5.1</version>
+    <title>Ultimo SDK</title>
+    <authors>Pascal Meijerman</authors>
+    <readme>README.md</readme>
+    <description>A package to send requests to the ultimo api more easily</description>
+    <releaseNotes>1.0.0 Created client
+		1.1.0 Added BaseUltimoItem and Job Data models
+		1.2.0 Added single item support
+		1.3.0 Added header support and RestRequest support
+		1.3.3 Fixed bug with uri
+		1.4.0 - Improved Async and Body support.
+		- Improved the ultimo list response to use the length of the list when no count is returned from the response.
+		- Improved uri handling
+		- Updated Readme
+		1.5.0 Added GetAllItems and GetAllItemsAsync method
+		1.5.1 Better Error handeling for GetAllItems methods</releaseNotes>
+    <copyright>Esri Nederland</copyright>
+    <repository type="git" commit="ef04508fdc8b73694a4977e08a37c7617957d77c" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="EsriNl.Net.Sdk" version="2.2.5" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>
